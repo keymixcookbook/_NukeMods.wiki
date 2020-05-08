@@ -38,7 +38,7 @@ package list:
 ![ExprPrompt](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/ExprPrompt/v1.0/ExprPrompt.jpg?raw=true)
 
 - nukepedia: [link](http://www.nukepedia.com/python/ui/exprprompt)
--  [direct download](https://github.com/tianlunjiang/_NukeStudio/tree/master/__Doc/_wiki/ExprPrompt/_zip/ExprPrompt_v1.0.zip)
+-  [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/ExprPrompt/_zip/ExprPrompt_v1.0.zip)
 
 [&#9776; Back to top](#Tool-list)
 
@@ -54,7 +54,7 @@ package list:
 ![SetLabel](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/Labler/labeler.png?raw=true)
 
 - nukepedia: [link](http://www.nukepedia.com/python/nodegraph/ku_labler)
-- [direct download](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/Labler/_zip/labler_v1.0.zip)
+- [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/Labler/_zip/labler_v1.0.zip)
 
 [&#9776; Back to top](#Tool-list)
 
@@ -72,6 +72,6 @@ package list:
 ![GradeAOV](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/GradeAOV/overview.png?raw=true)
 
 - nukepedia: [link](http://www.nukepedia.com/...)
-- [direct download](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/GradeAOV/_zip/GradeAOV_v1.0.zip)
+- [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/GradeAOV/_zip/GradeAOV_v1.0.zip)
 
 [&#9776; Back to top](#Tool-list)
