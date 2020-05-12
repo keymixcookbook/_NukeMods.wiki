@@ -30,12 +30,44 @@ package list:
 - keywards replacement for multiple channels and expr fields
 - choose channels for expressions
 - adding wrapers
+- cyclable buttons for which expr knob to fill
+- with preset buttons for quick actions
+- `$ch`: sub for channels; `$ly`: sub for layers
 
 package list:
 - `ExprPrompt.py`
 - `Qt.py`
 
 ![ExprPrompt](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/ExprPrompt/_img/ExprPrompt_v1.1.png?raw=true)
+
+String input autocomplet presets:
+```python
+['rgb', 'rgba', 'alpha', 'max(r,g,b)', 'min(r,g,b)', 'a>0',
+'r/g', 'r/b', 'g/r', 'g/b', 'b/r', 'b/g',
+'isinf($ch)?$ch(x+1,y):$ch','isnan($ch)?$ch(x-1,y):$ch']
+```
+
+Preset Buttons
+```python
+{'STMap': [
+    ('expr0','(x+0.5)/width'),
+    ('expr1','(y+0.5)/height')
+    ],
+'Luma-Rec709': [
+    ('expr0', 'r*0.2126+g*0.7152+b*0.0722'),
+    ('channel0','rgb')
+    ],
+'Raw Lighting': [
+    ('expr0', 'rgba.red/<albeto>.red'),
+    ('expr1', 'rgba.green/<albeto>.green'),
+    ('expr2', 'rgba.blue/<albeto>.blue')
+    ],
+'Depth Normalize': [
+    ('channel0', 'depth'),
+    ('expr0', 'z==0?0:1/z')
+    ]
+}
+```
 
 - nukepedia: [link](http://www.nukepedia.com/python/ui/exprprompt)
 - [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/ExprPrompt/_zip/ExprPrompt_v1.1.zip)
