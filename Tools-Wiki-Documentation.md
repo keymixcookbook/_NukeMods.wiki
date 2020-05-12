@@ -24,7 +24,7 @@ package list:
 [&#9776; Back to top](#Tool-list)
 
 # ExprPrompt
-`version 1.0`
+`version 1.1`
 
 **frameless popup UI for nuke expressions**
 - keywards replacement for multiple channels and expr fields
@@ -35,10 +35,10 @@ package list:
 - `ExprPrompt.py`
 - `Qt.py`
 
-![ExprPrompt](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/ExprPrompt/v1.0/ExprPrompt.jpg?raw=true)
+![ExprPrompt](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/ExprPrompt/_img/ExprPrompt_v1.1.png?raw=true)
 
 - nukepedia: [link](http://www.nukepedia.com/python/ui/exprprompt)
--  [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/ExprPrompt/_zip/ExprPrompt_v1.0.zip)
+- [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/ExprPrompt/_zip/ExprPrompt_v1.1.zip)
 
 [&#9776; Back to top](#Tool-list)
 
