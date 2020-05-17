@@ -5,7 +5,7 @@
 ***
 
 # TestFlight
-`version 0.0 (beta)`
+`version 0.1 (beta)`
 
 **nuke dockable panel for testing python modules with click of a button**
 - Browse directory for modules
@@ -13,13 +13,13 @@
 
 
 package list:
-- `TestFlight_v0.0.py`
+- `TestFlight_v0.1.py`
 - `Qt.py`
 
 ![mod_testflight](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/TestFlight/v0.0/TestFlight_v0.0.png?raw=true)
 
 - nukepedia: [link](http://www.nukepedia.com/python/misc/kp_testflight_v1)
-- [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/TestFlight/_zip/TestFlight_v0.0.zip)
+- [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/TestFlight/_zip/TestFlight_v0.1.zip)
 
 [&#9776; Back to top](#Tool-list)
 
