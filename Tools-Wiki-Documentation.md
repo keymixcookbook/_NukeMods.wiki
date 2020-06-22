@@ -5,21 +5,26 @@
 ***
 
 # TestFlight
-`version 0.1 (beta)`
+`version 2.0`
 
 **nuke dockable panel for testing python modules with click of a button**
 - Browse directory for modules
 - select module to test with auto populated dropdown
 
+*version 2.0*
+- update core test function to match exactly with nuke's built-in `Script Editor`
+- Save test log in `.nuke/` directory and load recently successful execute on relaunch
+- add `function to call` field, custom single-line debug code to execute
+
 
 package list:
-- `TestFlight_v0.1.py`
+- `TestFlight_v2.0.py`
 - `Qt.py`
 
-![mod_testflight](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/TestFlight/v0.0/TestFlight_v0.0.png?raw=true)
+![mod_testflight](https://github.com/tianlunjiang/_NukeStudio/blob/master/__Doc/_wiki/TestFlight/_img/TestFlight_v2.0.png?raw=true)
 
 - nukepedia: [link](http://www.nukepedia.com/python/misc/kp_testflight_v1)
-- [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/TestFlight/_zip/TestFlight_v0.1.zip)
+- [direct download](https://github.com/tianlunjiang/_NukeStudio/raw/master/__Doc/_wiki/TestFlight/_zip/TestFlight_v2.0.zip)
 
 [&#9776; Back to top](#Tool-list)
 
